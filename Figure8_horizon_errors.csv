@@ -1,0 +1,1001 @@
+Model,Horizon,Quantity,Unit,Repository_scoring,Within_flight_scoring
+Naive,1,Position,m,0.0142768836,0.0142768834
+Naive,1,Linear velocity,m/s,0.0328526746,0.0328526748
+Naive,1,Orientation,rad,0.0070852011,0.0070852011
+Naive,1,Angular velocity,rad/s,0.0795995691,0.0795995690
+Naive,2,Position,m,0.0286274505,0.0285492241
+Naive,2,Linear velocity,m/s,0.0654955114,0.0654878471
+Naive,2,Orientation,rad,0.0141527254,0.0141510317
+Naive,2,Angular velocity,rad/s,0.1490577815,0.1489691661
+Naive,3,Position,m,0.0429709748,0.0428131504
+Naive,3,Linear velocity,m/s,0.0977984181,0.0977791891
+Naive,3,Orientation,rad,0.0211857327,0.0211818398
+Naive,3,Angular velocity,rad/s,0.2015167762,0.2012932707
+Naive,4,Position,m,0.0573032762,0.0570645435
+Naive,4,Linear velocity,m/s,0.1297443565,0.1297077111
+Naive,4,Orientation,rad,0.0281740898,0.0281670501
+Naive,4,Angular velocity,rad/s,0.2357796287,0.2354162930
+Naive,5,Position,m,0.0716231145,0.0713022226
+Naive,5,Linear velocity,m/s,0.1614168447,0.1613552906
+Naive,5,Orientation,rad,0.0351136827,0.0351021944
+Naive,5,Angular velocity,rad/s,0.2565936572,0.2561191531
+Naive,6,Position,m,0.0859266281,0.0855223748
+Naive,6,Linear velocity,m/s,0.1929202831,0.1928252816
+Naive,6,Orientation,rad,0.0420045929,0.0419871520
+Naive,6,Angular velocity,rad/s,0.2725348329,0.2719809566
+Naive,7,Position,m,0.1002139713,0.0997251957
+Naive,7,Linear velocity,m/s,0.2243305350,0.2241920984
+Naive,7,Orientation,rad,0.0488513253,0.0488264150
+Naive,7,Angular velocity,rad/s,0.2909350115,0.2903144585
+Naive,8,Position,m,0.1144830961,0.1139086818
+Naive,8,Linear velocity,m/s,0.2556809078,0.2554891676
+Naive,8,Orientation,rad,0.0556578647,0.0556240763
+Naive,8,Angular velocity,rad/s,0.3137042443,0.3130082866
+Naive,9,Position,m,0.1287342796,0.1280731667
+Naive,9,Linear velocity,m/s,0.2869737306,0.2867196500
+Naive,9,Orientation,rad,0.0624285980,0.0623847130
+Naive,9,Angular velocity,rad/s,0.3375060893,0.3367265805
+Naive,10,Position,m,0.1429682202,0.1422194229
+Naive,10,Linear velocity,m/s,0.3181994525,0.3178742633
+Naive,10,Orientation,rad,0.0691666758,0.0691116081
+Naive,10,Angular velocity,rad/s,0.3595853861,0.3587237674
+Naive,11,Position,m,0.1571854802,0.1563481046
+Naive,11,Linear velocity,m/s,0.3493436108,0.3489377468
+Naive,11,Orientation,rad,0.0758738212,0.0758065750
+Naive,11,Angular velocity,rad/s,0.3792747792,0.3783390149
+Naive,12,Position,m,0.1713861939,0.1704594494
+Naive,12,Linear velocity,m/s,0.3803980004,0.3799007200
+Naive,12,Orientation,rad,0.0825505027,0.0824701381
+Naive,12,Angular velocity,rad/s,0.3975200988,0.3965142647
+Naive,13,Position,m,0.1855695340,0.1845527338
+Naive,13,Linear velocity,m/s,0.4113657455,0.4107654480
+Naive,13,Orientation,rad,0.0891956469,0.0891012560
+Naive,13,Angular velocity,rad/s,0.4155335185,0.4144648665
+Naive,14,Position,m,0.1997335243,0.1986260787
+Naive,14,Linear velocity,m/s,0.4422499001,0.4415348108
+Naive,14,Orientation,rad,0.0958072443,0.0956979334
+Naive,14,Angular velocity,rad/s,0.4335376434,0.4324153060
+Naive,15,Position,m,0.2138750853,0.2126764911
+Naive,15,Linear velocity,m/s,0.4730524933,0.4722109795
+Naive,15,Orientation,rad,0.1023829597,0.1022578397
+Naive,15,Angular velocity,rad/s,0.4514141083,0.4502426864
+Naive,16,Position,m,0.2279912327,0.2267010615
+Naive,16,Linear velocity,m/s,0.5037735948,0.5027937767
+Naive,16,Orientation,rad,0.1089211758,0.1087793679
+Naive,16,Angular velocity,rad/s,0.4687719146,0.4675556366
+Naive,17,Position,m,0.2420795321,0.2406974233
+Naive,17,Linear velocity,m/s,0.5344101344,0.5332798419
+Naive,17,Orientation,rad,0.1154208259,0.1152614719
+Naive,17,Angular velocity,rad/s,0.4856079316,0.4843469745
+Naive,18,Position,m,0.2561379225,0.2546635835
+Naive,18,Linear velocity,m/s,0.5649571990,0.5636647714
+Naive,18,Orientation,rad,0.1218811223,0.1217033919
+Naive,18,Angular velocity,rad/s,0.5019590957,0.5006546997
+Naive,19,Position,m,0.2701645309,0.2685977452
+Naive,19,Linear velocity,m/s,0.5954108597,0.5939455319
+Naive,19,Orientation,rad,0.1283012758,0.1281043900
+Naive,19,Angular velocity,rad/s,0.5180380195,0.5166932073
+Naive,20,Position,m,0.2841575555,0.2824981955
+Naive,20,Linear velocity,m/s,0.6257698679,0.6241211012
+Naive,20,Orientation,rad,0.1346803905,0.1344636464
+Naive,20,Angular velocity,rad/s,0.5338562297,0.5324713974
+Naive,21,Position,m,0.2981151987,0.2963632364
+Naive,21,Linear velocity,m/s,0.6560351165,0.6541917924
+Naive,21,Orientation,rad,0.1410173284,0.1407801234
+Naive,21,Angular velocity,rad/s,0.5493924828,0.5479670868
+Naive,22,Position,m,0.3120356352,0.3101911500
+Naive,22,Linear velocity,m/s,0.6862074075,0.6841577365
+Naive,22,Orientation,rad,0.1473108477,0.1470526709
+Naive,22,Angular velocity,rad/s,0.5647678670,0.5632986612
+Naive,23,Position,m,0.3259170070,0.3239801908
+Naive,23,Linear velocity,m/s,0.7162835844,0.7140157686
+Naive,23,Orientation,rad,0.1535596180,0.1532800238
+Naive,23,Angular velocity,rad/s,0.5801221699,0.5786062475
+Naive,24,Position,m,0.3397574343,0.3377285960
+Naive,24,Linear velocity,m/s,0.7462561902,0.7437590712
+Naive,24,Orientation,rad,0.1597624155,0.1594609682
+Naive,24,Angular velocity,rad/s,0.5953334888,0.5937712186
+Naive,25,Position,m,0.3535550346,0.3514346025
+Naive,25,Linear velocity,m/s,0.7761156092,0.7733786545
+Naive,25,Orientation,rad,0.1659181628,0.1655944277
+Naive,25,Angular velocity,rad/s,0.6100573496,0.6084500474
+Naive,26,Position,m,0.3673079429,0.3650964624
+Naive,26,Linear velocity,m/s,0.8058538847,0.8028665847
+Naive,26,Orientation,rad,0.1720259820,0.1716794918
+Naive,26,Angular velocity,rad/s,0.6241405247,0.6224889679
+Naive,27,Position,m,0.3810143317,0.3787124514
+Naive,27,Linear velocity,m/s,0.8354669897,0.8322182517
+Naive,27,Orientation,rad,0.1780851887,0.1777154741
+Naive,27,Angular velocity,rad/s,0.6376617015,0.6359608497
+Naive,28,Position,m,0.3946724272,0.3922808792
+Naive,28,Linear velocity,m/s,0.8649559917,0.8614340458
+Naive,28,Orientation,rad,0.1840954467,0.1837020484
+Naive,28,Angular velocity,rad/s,0.6507323589,0.6489724215
+Naive,29,Position,m,0.4082805202,0.4058000986
+Naive,29,Linear velocity,m/s,0.8943224001,0.8905153210
+Naive,29,Orientation,rad,0.1900567726,0.1896392744
+Naive,29,Angular velocity,rad/s,0.6635234601,0.6616943878
+Naive,30,Position,m,0.4218369662,0.4192685105
+Naive,30,Linear velocity,m/s,0.9235615316,0.9194579263
+Naive,30,Orientation,rad,0.1959690754,0.1955271159
+Naive,30,Angular velocity,rad/s,0.6762019599,0.6743013959
+Naive,31,Position,m,0.4353401721,0.4326845573
+Naive,31,Linear velocity,m/s,0.9526656733,0.9482549139
+Naive,31,Orientation,rad,0.2018325655,0.2013658372
+Naive,31,Angular velocity,rad/s,0.6888200289,0.6868494110
+Naive,32,Position,m,0.4487885692,0.4460467037
+Naive,32,Linear velocity,m/s,0.9816279358,0.9768998492
+Naive,32,Orientation,rad,0.2076479356,0.2071561712
+Naive,32,Angular velocity,rad/s,0.7012927248,0.6992470907
+Naive,33,Position,m,0.4621805826,0.4593534145
+Naive,33,Linear velocity,m/s,1.0104417370,1.0053861032
+Naive,33,Orientation,rad,0.2134152747,0.2128982365
+Naive,33,Angular velocity,rad/s,0.7135025773,0.7113695935
+Naive,34,Position,m,0.4755146051,0.4726031388
+Naive,34,Linear velocity,m/s,1.0391011909,1.0337073704
+Naive,34,Orientation,rad,0.2191341719,0.2185916450
+Naive,34,Angular velocity,rad/s,0.7253840544,0.7231486590
+Naive,35,Position,m,0.4887889825,0.4857943028
+Naive,35,Linear velocity,m/s,1.0676024249,1.0618595174
+Naive,35,Orientation,rad,0.2248048182,0.2242366044
+Naive,35,Angular velocity,rad/s,0.7369778466,0.7346286042
+Naive,36,Position,m,0.5020020137,0.4989253086
+Naive,36,Linear velocity,m/s,1.0959443904,1.0898421478
+Naive,36,Orientation,rad,0.2304275346,0.2298334496
+Naive,36,Angular velocity,rad/s,0.7482724828,0.7458049615
+Naive,37,Position,m,0.5151519622,0.5119945389
+Naive,37,Linear velocity,m/s,1.1241277849,1.1176573830
+Naive,37,Orientation,rad,0.2360025586,0.2353824277
+Naive,37,Angular velocity,rad/s,0.7592914279,0.7567047718
+Naive,38,Position,m,0.5282370815,0.5250003672
+Naive,38,Linear velocity,m/s,1.1521515903,1.1453049989
+Naive,38,Orientation,rad,0.2415301342,0.2408837753
+Naive,38,Angular velocity,rad/s,0.7700230482,0.7673103219
+Naive,39,Position,m,0.5412556546,0.5379411769
+Naive,39,Linear velocity,m/s,1.1800118151,1.1727799462
+Naive,39,Orientation,rad,0.2470108301,0.2463380179
+Naive,39,Angular velocity,rad/s,0.7804763683,0.7776218784
+Naive,40,Position,m,0.5542060467,0.5508153879
+Naive,40,Linear velocity,m/s,1.2077039132,1.2000753440
+Naive,40,Orientation,rad,0.2524456000,0.2517460188
+Naive,40,Angular velocity,rad/s,0.7908197451,0.7878072957
+Naive,41,Position,m,0.5670867587,0.5636214817
+Naive,41,Linear velocity,m/s,1.2352240633,1.2271860333
+Naive,41,Orientation,rad,0.2578348908,0.2571080846
+Naive,41,Angular velocity,rad/s,0.8011083543,0.7979213355
+Naive,42,Position,m,0.5798964628,0.5763580176
+Naive,42,Linear velocity,m/s,1.2625696855,1.2541110404
+Naive,42,Orientation,rad,0.2631776319,0.2624229557
+Naive,42,Angular velocity,rad/s,0.8112581051,0.8078768514
+Naive,43,Position,m,0.5926340066,0.5890236311
+Naive,43,Linear velocity,m/s,1.2897400439,1.2808538535
+Naive,43,Orientation,rad,0.2684726027,0.2676891616
+Naive,43,Angular velocity,rad/s,0.8211836315,0.8175825608
+Naive,44,Position,m,0.6052983851,0.6016170160
+Naive,44,Linear velocity,m/s,1.3167354691,1.3074193595
+Naive,44,Orientation,rad,0.2737189674,0.2729055454
+Naive,44,Angular velocity,rad/s,0.8307752238,0.8269208834
+Naive,45,Position,m,0.6178886952,0.6141369001
+Naive,45,Linear velocity,m/s,1.3435552576,1.3338096848
+Naive,45,Orientation,rad,0.2789160380,0.2780710294
+Naive,45,Angular velocity,rad/s,0.8399902351,0.8358445818
+Naive,46,Position,m,0.6304040923,0.6265820237
+Naive,46,Linear velocity,m/s,1.3701963487,1.3600225787
+Naive,46,Orientation,rad,0.2840631489,0.2831845179
+Naive,46,Angular velocity,rad/s,0.8490357614,0.8445648580
+Naive,47,Position,m,0.6428437615,0.6389511289
+Naive,47,Linear velocity,m/s,1.3966553296,1.3860546741
+Naive,47,Orientation,rad,0.2891596571,0.2882449363
+Naive,47,Angular velocity,rad/s,0.8580492053,0.8532265227
+Naive,48,Position,m,0.6552068993,0.6512429572
+Naive,48,Linear velocity,m/s,1.4229301218,1.4119046424
+Naive,48,Orientation,rad,0.2942049912,0.2932513112
+Naive,48,Angular velocity,rad/s,0.8668960379,0.8616971160
+Naive,49,Position,m,0.6674926931,0.6634562473
+Naive,49,Linear velocity,m/s,1.4490196014,1.4375730506
+Naive,49,Orientation,rad,0.2991986781,0.2982028145
+Naive,49,Angular velocity,rad/s,0.8754569274,0.8698547651
+Naive,50,Position,m,0.6797002898,0.6755897278
+Naive,50,Linear velocity,m/s,1.4749223288,1.4630600107
+Naive,50,Orientation,rad,0.3041403504,0.3030987762
+Naive,50,Angular velocity,rad/s,0.8837226341,0.8776907657
+Physics,1,Position,m,0.0012835758,0.0012835754
+Physics,1,Linear velocity,m/s,0.0080326286,0.0080326287
+Physics,1,Orientation,rad,0.0010675605,0.0010675606
+Physics,1,Angular velocity,rad/s,0.0795995691,0.0795995690
+Physics,2,Position,m,0.0026609713,0.0025840254
+Physics,2,Linear velocity,m/s,0.0154577495,0.0154525272
+Physics,2,Orientation,rad,0.0021717882,0.0021706954
+Physics,2,Angular velocity,rad/s,0.1490577815,0.1489691661
+Physics,3,Position,m,0.0040281290,0.0038741388
+Physics,3,Linear velocity,m/s,0.0219684854,0.0219566499
+Physics,3,Orientation,rad,0.0035760993,0.0035739829
+Physics,3,Angular velocity,rad/s,0.2015167762,0.2012932707
+Physics,4,Position,m,0.0053620145,0.0051309328
+Physics,4,Linear velocity,m/s,0.0275512533,0.0275297872
+Physics,4,Orientation,rad,0.0053355989,0.0053320086
+Physics,4,Angular velocity,rad/s,0.2357796287,0.2354162930
+Physics,5,Position,m,0.0066500109,0.0063418383
+Physics,5,Linear velocity,m/s,0.0324909042,0.0324548812
+Physics,5,Orientation,rad,0.0073948655,0.0073891017
+Physics,5,Angular velocity,rad/s,0.2565936572,0.2561191531
+Physics,6,Position,m,0.0078891599,0.0075039422
+Physics,6,Linear velocity,m/s,0.0371915974,0.0371351673
+Physics,6,Orientation,rad,0.0096815993,0.0096726738
+Physics,6,Angular velocity,rad/s,0.2725348329,0.2719809566
+Physics,7,Position,m,0.0090884953,0.0086263110
+Physics,7,Linear velocity,m/s,0.0419498601,0.0418663769
+Physics,7,Orientation,rad,0.0121431353,0.0121297595
+Physics,7,Angular velocity,rad/s,0.2909350115,0.2903144585
+Physics,8,Position,m,0.0102614378,0.0097223897
+Physics,8,Linear velocity,m/s,0.0468585818,0.0467414548
+Physics,8,Orientation,rad,0.0147589477,0.0147398794
+Physics,8,Angular velocity,rad/s,0.3137042443,0.3130082866
+Physics,9,Position,m,0.0114261623,0.0108104209
+Physics,9,Linear velocity,m/s,0.0518749559,0.0517179098
+Physics,9,Orientation,rad,0.0175359867,0.0175104015
+Physics,9,Angular velocity,rad/s,0.3375060893,0.3367265805
+Physics,10,Position,m,0.0126042937,0.0119121242
+Physics,10,Linear velocity,m/s,0.0569653955,0.0567617116
+Physics,10,Orientation,rad,0.0204920648,0.0204592617
+Physics,10,Angular velocity,rad/s,0.3595853861,0.3587237674
+Physics,11,Position,m,0.0138127528,0.0130445448
+Physics,11,Linear velocity,m/s,0.0621315129,0.0618739911
+Physics,11,Orientation,rad,0.0236463621,0.0236055706
+Physics,11,Angular velocity,rad/s,0.3792747792,0.3783390149
+Physics,12,Position,m,0.0150625536,0.0142188321
+Physics,12,Linear velocity,m/s,0.0674171584,0.0670977525
+Physics,12,Orientation,rad,0.0270054235,0.0269556998
+Physics,12,Angular velocity,rad/s,0.3975200988,0.3965142647
+Physics,13,Position,m,0.0163615586,0.0154429293
+Physics,13,Linear velocity,m/s,0.0728751731,0.0724850670
+Physics,13,Orientation,rad,0.0305637362,0.0305042738
+Physics,13,Angular velocity,rad/s,0.4155335185,0.4144648665
+Physics,14,Position,m,0.0177136005,0.0167207043
+Physics,14,Linear velocity,m/s,0.0785427397,0.0780731810
+Physics,14,Orientation,rad,0.0343111967,0.0342412645
+Physics,14,Angular velocity,rad/s,0.4335376434,0.4324153060
+Physics,15,Position,m,0.0191172361,0.0180507630
+Physics,15,Linear velocity,m/s,0.0844354739,0.0838774611
+Physics,15,Orientation,rad,0.0382353252,0.0381542622
+Physics,15,Angular velocity,rad/s,0.4514141083,0.4502426864
+Physics,16,Position,m,0.0205714712,0.0194321988
+Physics,16,Linear velocity,m/s,0.0905792819,0.0899231210
+Physics,16,Orientation,rad,0.0423230336,0.0422302227
+Physics,16,Angular velocity,rad/s,0.4687719146,0.4675556366
+Physics,17,Position,m,0.0220751137,0.0208639003
+Physics,17,Linear velocity,m/s,0.0970016313,0.0962373272
+Physics,17,Orientation,rad,0.0465684036,0.0464632084
+Physics,17,Angular velocity,rad/s,0.4856079316,0.4843469745
+Physics,18,Position,m,0.0236287453,0.0223465269
+Physics,18,Linear velocity,m/s,0.1037294290,0.1028472832
+Physics,18,Orientation,rad,0.0509698544,0.0508516099
+Physics,18,Angular velocity,rad/s,0.5019590957,0.5006546997
+Physics,19,Position,m,0.0252364217,0.0238842284
+Physics,19,Linear velocity,m/s,0.1107927353,0.1097837186
+Physics,19,Orientation,rad,0.0555254385,0.0553934027
+Physics,19,Angular velocity,rad/s,0.5180380195,0.5166932073
+Physics,20,Position,m,0.0269024868,0.0254814153
+Physics,20,Linear velocity,m/s,0.1182230282,0.1170785264
+Physics,20,Orientation,rad,0.0602312029,0.0600843378
+Physics,20,Angular velocity,rad/s,0.5338562297,0.5324713974
+Physics,21,Position,m,0.0286296307,0.0271407735
+Physics,21,Linear velocity,m/s,0.1260286185,0.1247398396
+Physics,21,Orientation,rad,0.0650843340,0.0649215653
+Physics,21,Angular velocity,rad/s,0.5493924828,0.5479670868
+Physics,22,Position,m,0.0304214751,0.0288659640
+Physics,22,Linear velocity,m/s,0.1342205442,0.1327783527
+Physics,22,Orientation,rad,0.0700797166,0.0699005025
+Physics,22,Angular velocity,rad/s,0.5647678670,0.5632986612
+Physics,23,Position,m,0.0322813709,0.0306604381
+Physics,23,Linear velocity,m/s,0.1428264376,0.1412214889
+Physics,23,Orientation,rad,0.0752124628,0.0750165706
+Physics,23,Angular velocity,rad/s,0.5801221699,0.5786062475
+Physics,24,Position,m,0.0342138802,0.0325288847
+Physics,24,Linear velocity,m/s,0.1518818188,0.1501044877
+Physics,24,Orientation,rad,0.0804788520,0.0802664254
+Physics,24,Angular velocity,rad/s,0.5953334888,0.5937712186
+Physics,25,Position,m,0.0362225988,0.0344750250
+Physics,25,Linear velocity,m/s,0.1613971546,0.1594378675
+Physics,25,Orientation,rad,0.0858767427,0.0856481629
+Physics,25,Angular velocity,rad/s,0.6100573496,0.6084500474
+Physics,26,Position,m,0.0383127288,0.0365041602
+Physics,26,Linear velocity,m/s,0.1713595457,0.1692088311
+Physics,26,Orientation,rad,0.0914034097,0.0911586637
+Physics,26,Angular velocity,rad/s,0.6241405247,0.6224889679
+Physics,27,Position,m,0.0404897860,0.0386218948
+Physics,27,Linear velocity,m/s,0.1817790296,0.1794273506
+Physics,27,Orientation,rad,0.0970542018,0.0967924602
+Physics,27,Angular velocity,rad/s,0.6376617015,0.6359608497
+Physics,28,Position,m,0.0427585010,0.0408330431
+Physics,28,Linear velocity,m/s,0.1926446541,0.1900816494
+Physics,28,Orientation,rad,0.1028249218,0.1025450155
+Physics,28,Angular velocity,rad/s,0.6507323589,0.6489724215
+Physics,29,Position,m,0.0451230301,0.0431418029
+Physics,29,Linear velocity,m/s,0.2039988640,0.2012138078
+Physics,29,Orientation,rad,0.1087126018,0.1084139560
+Physics,29,Angular velocity,rad/s,0.6635234601,0.6616943878
+Physics,30,Position,m,0.0475878023,0.0455525512
+Physics,30,Linear velocity,m/s,0.2158816330,0.2128642896
+Physics,30,Orientation,rad,0.1147160380,0.1143984518
+Physics,30,Angular velocity,rad/s,0.6762019599,0.6743013959
+Physics,31,Position,m,0.0501577801,0.0480701980
+Physics,31,Linear velocity,m/s,0.2283462374,0.2250869095
+Physics,31,Orientation,rad,0.1208342841,0.1204976207
+Physics,31,Angular velocity,rad/s,0.6888200289,0.6868494110
+Physics,32,Position,m,0.0528385313,0.0507002750
+Physics,32,Linear velocity,m/s,0.2413741358,0.2378638152
+Physics,32,Orientation,rad,0.1270660789,0.1266877825
+Physics,32,Angular velocity,rad/s,0.7012927248,0.6992470907
+Physics,33,Position,m,0.0556370377,0.0534498144
+Physics,33,Linear velocity,m/s,0.2549825264,0.2512118888
+Physics,33,Orientation,rad,0.1334086534,0.1329716211
+Physics,33,Angular velocity,rad/s,0.7135025773,0.7113695935
+Physics,34,Position,m,0.0585608443,0.0563264281
+Physics,34,Linear velocity,m/s,0.2691642885,0.2651226253
+Physics,34,Orientation,rad,0.1398563470,0.1393497578
+Physics,34,Angular velocity,rad/s,0.7253840544,0.7231486590
+Physics,35,Position,m,0.0616147746,0.0593349720
+Physics,35,Linear velocity,m/s,0.2839165701,0.2795921240
+Physics,35,Orientation,rad,0.1464029246,0.1458189503
+Physics,35,Angular velocity,rad/s,0.7369778466,0.7346286042
+Physics,36,Position,m,0.0648016488,0.0624783925
+Physics,36,Linear velocity,m/s,0.2992400106,0.2946225922
+Physics,36,Orientation,rad,0.1530432968,0.1523770607
+Physics,36,Angular velocity,rad/s,0.7482724828,0.7458049615
+Physics,37,Position,m,0.0681264619,0.0657617334
+Physics,37,Linear velocity,m/s,0.3151469282,0.3102291119
+Physics,37,Orientation,rad,0.1597733519,0.1590188550
+Physics,37,Angular velocity,rad/s,0.7592914279,0.7567047718
+Physics,38,Position,m,0.0715950462,0.0691908622
+Physics,38,Linear velocity,m/s,0.3316380669,0.3264138068
+Physics,38,Orientation,rad,0.1665899360,0.1657336880
+Physics,38,Angular velocity,rad/s,0.7700230482,0.7673103219
+Physics,39,Position,m,0.0752141143,0.0727725899
+Physics,39,Linear velocity,m/s,0.3487242565,0.3431870823
+Physics,39,Orientation,rad,0.1734904075,0.1725284488
+Physics,39,Angular velocity,rad/s,0.7804763683,0.7776218784
+Physics,40,Position,m,0.0789904586,0.0765137674
+Physics,40,Linear velocity,m/s,0.3664197497,0.3605582441
+Physics,40,Orientation,rad,0.1804720504,0.1794006748
+Physics,40,Angular velocity,rad/s,0.7908197451,0.7878072957
+Physics,41,Position,m,0.0829306014,0.0804208071
+Physics,41,Linear velocity,m/s,0.3847341779,0.3785345952
+Physics,41,Orientation,rad,0.1875323316,0.1863454849
+Physics,41,Angular velocity,rad/s,0.8011083543,0.7979213355
+Physics,42,Position,m,0.0870414559,0.0845004885
+Physics,42,Linear velocity,m/s,0.4036762022,0.3971261829
+Physics,42,Orientation,rad,0.1946693458,0.1933515259
+Physics,42,Angular velocity,rad/s,0.8112581051,0.8078768514
+Physics,43,Position,m,0.0913298819,0.0887593549
+Physics,43,Linear velocity,m/s,0.4232519262,0.4163435615
+Physics,43,Orientation,rad,0.2018824009,0.2004062335
+Physics,43,Angular velocity,rad/s,0.8211836315,0.8175825608
+Physics,44,Position,m,0.0958025160,0.0932036303
+Physics,44,Linear velocity,m/s,0.4434666903,0.4361976561
+Physics,44,Orientation,rad,0.2091712189,0.2075230791
+Physics,44,Angular velocity,rad/s,0.8307752238,0.8269208834
+Physics,45,Position,m,0.1004660445,0.0978396395
+Physics,45,Linear velocity,m/s,0.4643188881,0.4566905303
+Physics,45,Orientation,rad,0.2165339677,0.2146875469
+Physics,45,Angular velocity,rad/s,0.8399902351,0.8358445818
+Physics,46,Position,m,0.1053273631,0.1026739444
+Physics,46,Linear velocity,m/s,0.4858064510,0.4778208192
+Physics,46,Orientation,rad,0.2239677222,0.2218997737
+Physics,46,Angular velocity,rad/s,0.8490357614,0.8445648580
+Physics,47,Position,m,0.1103936680,0.1077132818
+Physics,47,Linear velocity,m/s,0.5079316182,0.4995899981
+Physics,47,Orientation,rad,0.2314703647,0.2291294640
+Physics,47,Angular velocity,rad/s,0.8580492053,0.8532265227
+Physics,48,Position,m,0.1156724108,0.1129644925
+Physics,48,Linear velocity,m/s,0.5306962187,0.5219992383
+Physics,48,Orientation,rad,0.2390410729,0.2363895029
+Physics,48,Angular velocity,rad/s,0.8668960379,0.8616971160
+Physics,49,Position,m,0.1211713544,0.1184346518
+Physics,49,Linear velocity,m/s,0.5540978428,0.5450462606
+Physics,49,Orientation,rad,0.2466800275,0.2436969487
+Physics,49,Angular velocity,rad/s,0.8754569274,0.8698547651
+Physics,50,Position,m,0.1268982077,0.1241310957
+Physics,50,Linear velocity,m/s,0.5781339261,0.5687300254
+Physics,50,Orientation,rad,0.2543875364,0.2510521591
+Physics,50,Angular velocity,rad/s,0.8837226341,0.8776907657
+Residual MLP,1,Position,m,0.0032004075,0.0032004071
+Residual MLP,1,Linear velocity,m/s,0.0116360625,0.0116360627
+Residual MLP,1,Orientation,rad,0.0022026790,0.0022026790
+Residual MLP,1,Angular velocity,rad/s,0.1137853716,0.1137853714
+Residual MLP,2,Position,m,0.0063934947,0.0063165446
+Residual MLP,2,Linear velocity,m/s,0.0224857641,0.0224803908
+Residual MLP,2,Orientation,rad,0.0043032892,0.0043021982
+Residual MLP,2,Angular velocity,rad/s,0.2064498222,0.2063718262
+Residual MLP,3,Position,m,0.0095264773,0.0093725435
+Residual MLP,3,Linear velocity,m/s,0.0323724077,0.0323603676
+Residual MLP,3,Orientation,rad,0.0065956194,0.0065934162
+Residual MLP,3,Angular velocity,rad/s,0.2819325768,0.2817371254
+Residual MLP,4,Position,m,0.0126118822,0.0123809322
+Residual MLP,4,Linear velocity,m/s,0.0413467686,0.0413251695
+Residual MLP,4,Orientation,rad,0.0092102027,0.0092063893
+Residual MLP,4,Angular velocity,rad/s,0.3444105940,0.3440964034
+Residual MLP,5,Position,m,0.0156545377,0.0153466322
+Residual MLP,5,Linear velocity,m/s,0.0496664605,0.0496310599
+Residual MLP,5,Orientation,rad,0.0122118392,0.0122055899
+Residual MLP,5,Angular velocity,rad/s,0.3974707360,0.3970680416
+Residual MLP,6,Position,m,0.0186581027,0.0182733226
+Residual MLP,6,Linear velocity,m/s,0.0576370576,0.0575824143
+Residual MLP,6,Orientation,rad,0.0156301719,0.0156205630
+Residual MLP,6,Angular velocity,rad/s,0.4443224271,0.4438609454
+Residual MLP,7,Position,m,0.0216311760,0.0211696465
+Residual MLP,7,Linear velocity,m/s,0.0655114141,0.0654311467
+Residual MLP,7,Orientation,rad,0.0194582529,0.0194443794
+Residual MLP,7,Angular velocity,rad/s,0.4873387172,0.4868302743
+Residual MLP,8,Position,m,0.0245817585,0.0240436832
+Residual MLP,8,Linear velocity,m/s,0.0733850835,0.0732727777
+Residual MLP,8,Orientation,rad,0.0236643773,0.0236454597
+Residual MLP,8,Angular velocity,rad/s,0.5269844924,0.5264242552
+Residual MLP,9,Position,m,0.0275179587,0.0269035788
+Residual MLP,9,Linear velocity,m/s,0.0812395266,0.0810892171
+Residual MLP,9,Orientation,rad,0.0282112952,0.0281866552
+Residual MLP,9,Angular velocity,rad/s,0.5628042864,0.5621865008
+Residual MLP,10,Position,m,0.0304504466,0.0297599935
+Residual MLP,10,Linear velocity,m/s,0.0890455241,0.0888511855
+Residual MLP,10,Orientation,rad,0.0330605467,0.0330295966
+Residual MLP,10,Angular velocity,rad/s,0.5949159053,0.5942440452
+Residual MLP,11,Position,m,0.0333878093,0.0326216322
+Residual MLP,11,Linear velocity,m/s,0.0968055862,0.0965604903
+Residual MLP,11,Orientation,rad,0.0381809268,0.0381430695
+Residual MLP,11,Angular velocity,rad/s,0.6236983072,0.6229816354
+Residual MLP,12,Position,m,0.0363351732,0.0354938394
+Residual MLP,12,Linear velocity,m/s,0.1045333034,0.1042298759
+Residual MLP,12,Orientation,rad,0.0435505719,0.0435052466
+Residual MLP,12,Angular velocity,rad/s,0.6493917413,0.6486277933
+Residual MLP,13,Position,m,0.0392979332,0.0383821357
+Residual MLP,13,Linear velocity,m/s,0.1122632916,0.1118931545
+Residual MLP,13,Orientation,rad,0.0491398160,0.0490865081
+Residual MLP,13,Angular velocity,rad/s,0.6723595112,0.6715469486
+Residual MLP,14,Position,m,0.0422775112,0.0412880853
+Residual MLP,14,Linear velocity,m/s,0.1200499091,0.1196045063
+Residual MLP,14,Orientation,rad,0.0549137877,0.0548520761
+Residual MLP,14,Angular velocity,rad/s,0.6929295057,0.6920752035
+Residual MLP,15,Position,m,0.0452739300,0.0442116614
+Residual MLP,15,Linear velocity,m/s,0.1279369217,0.1274073252
+Residual MLP,15,Orientation,rad,0.0608454221,0.0607749414
+Residual MLP,15,Angular velocity,rad/s,0.7112514175,0.7103603652
+Residual MLP,16,Position,m,0.0482855637,0.0471512861
+Residual MLP,16,Linear velocity,m/s,0.1359560206,0.1353326631
+Residual MLP,16,Orientation,rad,0.0669102687,0.0668306854
+Residual MLP,16,Angular velocity,rad/s,0.7275097173,0.7265778278
+Residual MLP,17,Position,m,0.0513112826,0.0501059907
+Residual MLP,17,Linear velocity,m/s,0.1441290115,0.1434026611
+Residual MLP,17,Orientation,rad,0.0730803471,0.0729913188
+Residual MLP,17,Angular velocity,rad/s,0.7418365937,0.7408563967
+Residual MLP,18,Position,m,0.0543506491,0.0530754014
+Residual MLP,18,Linear velocity,m/s,0.1524771090,0.1516394801
+Residual MLP,18,Orientation,rad,0.0793337787,0.0792349476
+Residual MLP,18,Angular velocity,rad/s,0.7543515221,0.7533213491
+Residual MLP,19,Position,m,0.0574025046,0.0560585216
+Residual MLP,19,Linear velocity,m/s,0.1610182854,0.1600619445
+Residual MLP,19,Orientation,rad,0.0856521795,0.0855433205
+Residual MLP,19,Angular velocity,rad/s,0.7651006415,0.7640247799
+Residual MLP,20,Position,m,0.0604679906,0.0590566186
+Residual MLP,20,Linear velocity,m/s,0.1697822740,0.1686999443
+Residual MLP,20,Orientation,rad,0.0920151056,0.0918960267
+Residual MLP,20,Angular velocity,rad/s,0.7741344188,0.7730152237
+Residual MLP,21,Position,m,0.0635508624,0.0620733883
+Residual MLP,21,Linear velocity,m/s,0.1787954975,0.1775792080
+Residual MLP,21,Orientation,rad,0.0984003962,0.0982709322
+Residual MLP,21,Angular velocity,rad/s,0.7815222354,0.7803580256
+Residual MLP,22,Position,m,0.0666535743,0.0651111777
+Residual MLP,22,Linear velocity,m/s,0.1880798105,0.1867205845
+Residual MLP,22,Orientation,rad,0.1047894723,0.1046494598
+Residual MLP,22,Angular velocity,rad/s,0.7874686441,0.7862574514
+Residual MLP,23,Position,m,0.0697783695,0.0681723735
+Residual MLP,23,Linear velocity,m/s,0.1976623909,0.1961509991
+Residual MLP,23,Orientation,rad,0.1111619123,0.1110111997
+Residual MLP,23,Angular velocity,rad/s,0.7921770963,0.7909217635
+Residual MLP,24,Position,m,0.0729275316,0.0712594242
+Residual MLP,24,Linear velocity,m/s,0.2075571354,0.2058847786
+Residual MLP,24,Orientation,rad,0.1174952166,0.1173336919
+Residual MLP,24,Angular velocity,rad/s,0.7959573600,0.7946627709
+Residual MLP,25,Position,m,0.0761026561,0.0743741113
+Residual MLP,25,Linear velocity,m/s,0.2177660010,0.2159246769
+Residual MLP,25,Orientation,rad,0.1237740410,0.1236017070
+Residual MLP,25,Angular velocity,rad/s,0.7989503188,0.7976179483
+Residual MLP,26,Position,m,0.0793065059,0.0775193287
+Residual MLP,26,Linear velocity,m/s,0.2282920149,0.2262735553
+Residual MLP,26,Orientation,rad,0.1299824011,0.1297993627
+Residual MLP,26,Angular velocity,rad/s,0.8012066141,0.7998342438
+Residual MLP,27,Position,m,0.0825425535,0.0806986805
+Residual MLP,27,Linear velocity,m/s,0.2391671503,0.2369627630
+Residual MLP,27,Orientation,rad,0.1361026253,0.1359090096
+Residual MLP,27,Angular velocity,rad/s,0.8027290199,0.8013147017
+Residual MLP,28,Position,m,0.0858136082,0.0839152246
+Residual MLP,28,Linear velocity,m/s,0.2504067212,0.2480071441
+Residual MLP,28,Orientation,rad,0.1421189686,0.1419149172
+Residual MLP,28,Angular velocity,rad/s,0.8036203664,0.8021638435
+Residual MLP,29,Position,m,0.0891210754,0.0871704167
+Residual MLP,29,Linear velocity,m/s,0.2620340947,0.2594297611
+Residual MLP,29,Orientation,rad,0.1480193574,0.1478048980
+Residual MLP,29,Angular velocity,rad/s,0.8040195572,0.8025147627
+Residual MLP,30,Position,m,0.0924677025,0.0904669245
+Residual MLP,30,Linear velocity,m/s,0.2740594703,0.2712411516
+Residual MLP,30,Orientation,rad,0.1537885584,0.1535636408
+Residual MLP,30,Angular velocity,rad/s,0.8040953658,0.8025388825
+Residual MLP,31,Position,m,0.0958576159,0.0938088804
+Residual MLP,31,Linear velocity,m/s,0.2864794281,0.2834386179
+Residual MLP,31,Orientation,rad,0.1594145114,0.1591789659
+Residual MLP,31,Angular velocity,rad/s,0.8039759352,0.8023656679
+Residual MLP,32,Position,m,0.0992945298,0.0972000027
+Residual MLP,32,Linear velocity,m/s,0.2992891366,0.2960177855
+Residual MLP,32,Orientation,rad,0.1648879506,0.1646415909
+Residual MLP,32,Angular velocity,rad/s,0.8038315721,0.8021618477
+Residual MLP,33,Position,m,0.1027819905,0.1006440190
+Residual MLP,33,Linear velocity,m/s,0.3124759340,0.3089661064
+Residual MLP,33,Orientation,rad,0.1701983648,0.1699408887
+Residual MLP,33,Angular velocity,rad/s,0.8038160980,0.8020761263
+Residual MLP,34,Position,m,0.1063225507,0.1041434959
+Residual MLP,34,Linear velocity,m/s,0.3260220428,0.3222653219
+Residual MLP,34,Orientation,rad,0.1753359939,0.1750669198
+Residual MLP,34,Angular velocity,rad/s,0.8039796602,0.8021566577
+Residual MLP,35,Position,m,0.1099184934,0.1077007271
+Residual MLP,35,Linear velocity,m/s,0.3399111752,0.3358986805
+Residual MLP,35,Orientation,rad,0.1802911345,0.1800098676
+Residual MLP,35,Angular velocity,rad/s,0.8044028420,0.8024874360
+Residual MLP,36,Position,m,0.1135695229,0.1113155238
+Residual MLP,36,Linear velocity,m/s,0.3541204897,0.3498438852
+Residual MLP,36,Orientation,rad,0.1850524020,0.1847583435
+Residual MLP,36,Angular velocity,rad/s,0.8050118771,0.8029980688
+Residual MLP,37,Position,m,0.1172774404,0.1149897628
+Residual MLP,37,Linear velocity,m/s,0.3686265161,0.3640789595
+Residual MLP,37,Orientation,rad,0.1896053042,0.1892979083
+Residual MLP,37,Angular velocity,rad/s,0.8057979614,0.8036753320
+Residual MLP,38,Position,m,0.1210417469,0.1187228732
+Residual MLP,38,Linear velocity,m/s,0.3834053799,0.3785807480
+Residual MLP,38,Orientation,rad,0.1939382738,0.1936169562
+Residual MLP,38,Angular velocity,rad/s,0.8066445132,0.8043954811
+Residual MLP,39,Position,m,0.1248644420,0.1225170907
+Residual MLP,39,Linear velocity,m/s,0.3984340198,0.3933256292
+Residual MLP,39,Orientation,rad,0.1980432327,0.1977073535
+Residual MLP,39,Angular velocity,rad/s,0.8076861807,0.8052912204
+Residual MLP,40,Position,m,0.1287476237,0.1263747248
+Residual MLP,40,Linear velocity,m/s,0.4136966893,0.4082958233
+Residual MLP,40,Orientation,rad,0.2019117941,0.2015610130
+Residual MLP,40,Angular velocity,rad/s,0.8094040386,0.8068460711
+Residual MLP,41,Position,m,0.1326938405,0.1302982187
+Residual MLP,41,Linear velocity,m/s,0.4291711802,0.4234677866
+Residual MLP,41,Orientation,rad,0.2055358840,0.2051702174
+Residual MLP,41,Angular velocity,rad/s,0.8120441489,0.8093070515
+Residual MLP,42,Position,m,0.1367036451,0.1342882052
+Residual MLP,42,Linear velocity,m/s,0.4448222127,0.4388083226
+Residual MLP,42,Orientation,rad,0.2089099256,0.2085295308
+Residual MLP,42,Angular velocity,rad/s,0.8156286765,0.8126909830
+Residual MLP,43,Position,m,0.1407789175,0.1383461637
+Residual MLP,43,Linear velocity,m/s,0.4606191719,0.4542906317
+Residual MLP,43,Orientation,rad,0.2120276425,0.2116327355
+Residual MLP,43,Angular velocity,rad/s,0.8205422346,0.8173716272
+Residual MLP,44,Position,m,0.1449210565,0.1424730220
+Residual MLP,44,Linear velocity,m/s,0.4765240392,0.4698810848
+Residual MLP,44,Orientation,rad,0.2148846568,0.2144753720
+Residual MLP,44,Angular velocity,rad/s,0.8272658279,0.8238231856
+Residual MLP,45,Position,m,0.1491306264,0.1466688017
+Residual MLP,45,Linear velocity,m/s,0.4924975469,0.4855426668
+Residual MLP,45,Orientation,rad,0.2174800703,0.2170560919
+Residual MLP,45,Angular velocity,rad/s,0.8362219671,0.8324665685
+Residual MLP,46,Position,m,0.1534072078,0.1509327494
+Residual MLP,46,Linear velocity,m/s,0.5084978570,0.5012345648
+Residual MLP,46,Orientation,rad,0.2198174290,0.2193774724
+Residual MLP,46,Angular velocity,rad/s,0.8467215134,0.8426167327
+Residual MLP,47,Position,m,0.1577506086,0.1552641353
+Residual MLP,47,Linear velocity,m/s,0.5244864694,0.5169182772
+Residual MLP,47,Orientation,rad,0.2219084457,0.2214505536
+Residual MLP,47,Angular velocity,rad/s,0.8584095109,0.8539262412
+Residual MLP,48,Position,m,0.1621618477,0.1596636878
+Residual MLP,48,Linear velocity,m/s,0.5404230811,0.5325544739
+Residual MLP,48,Orientation,rad,0.2237659953,0.2232878800
+Residual MLP,48,Angular velocity,rad/s,0.8713104548,0.8664205648
+Residual MLP,49,Position,m,0.1666412262,0.1641313145
+Residual MLP,49,Linear velocity,m/s,0.5562779607,0.5481149973
+Residual MLP,49,Orientation,rad,0.2254043082,0.2249034263
+Residual MLP,49,Angular velocity,rad/s,0.8854960373,0.8801715102
+Residual MLP,50,Position,m,0.1711891386,0.1686672462
+Residual MLP,50,Linear velocity,m/s,0.5720223466,0.5635725045
+Residual MLP,50,Orientation,rad,0.2268394844,0.2263129396
+Residual MLP,50,Angular velocity,rad/s,0.9005430390,0.8947597963
+Physics + residual,1,Position,m,0.0016441036,0.0016441031
+Physics + residual,1,Linear velocity,m/s,0.0091502122,0.0091502121
+Physics + residual,1,Orientation,rad,0.0027020974,0.0027020975
+Physics + residual,1,Angular velocity,rad/s,0.0911566640,0.0911566638
+Physics + residual,2,Position,m,0.0033858679,0.0033089563
+Physics + residual,2,Linear velocity,m/s,0.0175975800,0.0175923609
+Physics + residual,2,Orientation,rad,0.0055198217,0.0055187365
+Physics + residual,2,Angular velocity,rad/s,0.1713167576,0.1712267612
+Physics + residual,3,Position,m,0.0051254717,0.0049715813
+Physics + residual,3,Linear velocity,m/s,0.0250295697,0.0250177445
+Physics + residual,3,Orientation,rad,0.0085847857,0.0085827124
+Physics + residual,3,Angular velocity,rad/s,0.2357589472,0.2355334008
+Physics + residual,4,Position,m,0.0068440564,0.0066131667
+Physics + residual,4,Linear velocity,m/s,0.0314194212,0.0313978899
+Physics + residual,4,Orientation,rad,0.0119528207,0.0119494064
+Physics + residual,4,Angular velocity,rad/s,0.2847762768,0.2844144130
+Physics + residual,5,Position,m,0.0085287085,0.0082208667
+Physics + residual,5,Linear velocity,m/s,0.0369934047,0.0369575504
+Physics + residual,5,Orientation,rad,0.0156241437,0.0156186969
+Physics + residual,5,Angular velocity,rad/s,0.3231303123,0.3226621599
+Physics + residual,6,Position,m,0.0101769188,0.0097922060
+Physics + residual,6,Linear velocity,m/s,0.0421123437,0.0420563413
+Physics + residual,6,Orientation,rad,0.0195675473,0.0195590316
+Physics + residual,6,Angular velocity,rad/s,0.3569023972,0.3563582835
+Physics + residual,7,Position,m,0.0117919510,0.0113304733
+Physics + residual,7,Linear velocity,m/s,0.0470577751,0.0469750158
+Physics + residual,7,Orientation,rad,0.0237532992,0.0237403867
+Physics + residual,7,Angular velocity,rad/s,0.3905211776,0.3899115249
+Physics + residual,8,Position,m,0.0133841859,0.0128460970
+Physics + residual,8,Linear velocity,m/s,0.0519366936,0.0518204802
+Physics + residual,8,Orientation,rad,0.0281625119,0.0281438770
+Physics + residual,8,Angular velocity,rad/s,0.4247427672,0.4240625806
+Physics + residual,9,Position,m,0.0149669739,0.0143525116
+Physics + residual,9,Linear velocity,m/s,0.0567128998,0.0565569165
+Physics + residual,9,Orientation,rad,0.0327845118,0.0327591556
+Physics + residual,9,Angular velocity,rad/s,0.4576998918,0.4569444222
+Physics + residual,10,Position,m,0.0165542341,0.0158637316
+Physics + residual,10,Linear velocity,m/s,0.0613471357,0.0611448053
+Physics + residual,10,Orientation,rad,0.0376150948,0.0375822244
+Physics + residual,10,Angular velocity,rad/s,0.4879737610,0.4871478339
+Physics + residual,11,Position,m,0.0181562125,0.0173901033
+Physics + residual,11,Linear velocity,m/s,0.0658535656,0.0655977811
+Physics + residual,11,Orientation,rad,0.0426494163,0.0426082638
+Physics + residual,11,Angular velocity,rad/s,0.5152379766,0.5143518189
+Physics + residual,12,Position,m,0.0197809110,0.0189397156
+Physics + residual,12,Linear velocity,m/s,0.0702950625,0.0699782352
+Physics + residual,12,Orientation,rad,0.0478728452,0.0478226589
+Physics + residual,12,Angular velocity,rad/s,0.5399712809,0.5390321279
+Physics + residual,13,Position,m,0.0214278146,0.0205121335
+Physics + residual,13,Linear velocity,m/s,0.0747493203,0.0743632240
+Physics + residual,13,Orientation,rad,0.0532685136,0.0532084972
+Physics + residual,13,Angular velocity,rad/s,0.5626812403,0.5616916800
+Physics + residual,14,Position,m,0.0230956050,0.0221061252
+Physics + residual,14,Linear velocity,m/s,0.0792859700,0.0788221429
+Physics + residual,14,Orientation,rad,0.0588170123,0.0587464556
+Physics + residual,14,Angular velocity,rad/s,0.5835175878,0.5824797615
+Physics + residual,15,Position,m,0.0247810043,0.0237184822
+Physics + residual,15,Linear velocity,m/s,0.0839679149,0.0834173670
+Physics + residual,15,Orientation,rad,0.0644983188,0.0644165412
+Physics + residual,15,Angular velocity,rad/s,0.6024547965,0.6013723144
+Physics + residual,16,Position,m,0.0264798692,0.0253451198
+Physics + residual,16,Linear velocity,m/s,0.0888658051,0.0882187091
+Physics + residual,16,Orientation,rad,0.0702922383,0.0701986703
+Physics + residual,16,Angular velocity,rad/s,0.6194763978,0.6183560092
+Physics + residual,17,Position,m,0.0281884950,0.0269824267
+Physics + residual,17,Linear velocity,m/s,0.0940514937,0.0932976231
+Physics + residual,17,Orientation,rad,0.0761820230,0.0760761413
+Physics + residual,17,Angular velocity,rad/s,0.6346343750,0.6334830485
+Physics + residual,18,Position,m,0.0299044293,0.0286280291
+Physics + residual,18,Linear velocity,m/s,0.0995896706,0.0987192739
+Physics + residual,18,Orientation,rad,0.0821515213,0.0820328695
+Physics + residual,18,Angular velocity,rad/s,0.6480423329,0.6468637708
+Physics + residual,19,Position,m,0.0316275524,0.0302819378
+Physics + residual,19,Linear velocity,m/s,0.1055402163,0.1045445356
+Physics + residual,19,Orientation,rad,0.0881837061,0.0880518867
+Physics + residual,19,Angular velocity,rad/s,0.6597713139,0.6585637702
+Physics + residual,20,Position,m,0.0333606302,0.0319470026
+Physics + residual,20,Linear velocity,m/s,0.1119625184,0.1108332363
+Physics + residual,20,Orientation,rad,0.0942618157,0.0941164062
+Physics + residual,20,Angular velocity,rad/s,0.6698914987,0.6686499343
+Physics + residual,21,Position,m,0.0351050199,0.0336245921
+Physics + residual,21,Linear velocity,m/s,0.1189030019,0.1176311957
+Physics + residual,21,Orientation,rad,0.1003689407,0.1002095174
+Physics + residual,21,Angular velocity,rad/s,0.6784565993,0.6771807947
+Physics + residual,22,Position,m,0.0368613117,0.0353153237
+Physics + residual,22,Linear velocity,m/s,0.1263913717,0.1249672848
+Physics + residual,22,Orientation,rad,0.1064879313,0.1063141893
+Physics + residual,22,Angular velocity,rad/s,0.6855436260,0.6842376186
+Physics + residual,23,Position,m,0.0386321397,0.0370219296
+Physics + residual,23,Linear velocity,m/s,0.1344614535,0.1328749300
+Physics + residual,23,Orientation,rad,0.1126010309,0.1124128863
+Physics + residual,23,Angular velocity,rad/s,0.6912261314,0.6898908006
+Physics + residual,24,Position,m,0.0404207596,0.0387477831
+Physics + residual,24,Linear velocity,m/s,0.1431374485,0.1413784060
+Physics + residual,24,Orientation,rad,0.1186908351,0.1184883276
+Physics + residual,24,Angular velocity,rad/s,0.6955269839,0.6941583530
+Physics + residual,25,Position,m,0.0422308966,0.0404967341
+Physics + residual,25,Linear velocity,m/s,0.1524235396,0.1504823372
+Physics + residual,25,Orientation,rad,0.1247412614,0.1245243647
+Physics + residual,25,Angular velocity,rad/s,0.6984447201,0.6970417668
+Physics + residual,26,Position,m,0.0440656466,0.0422719968
+Physics + residual,26,Linear velocity,m/s,0.1623065706,0.1601736086
+Physics + residual,26,Orientation,rad,0.1307371991,0.1305056920
+Physics + residual,26,Angular velocity,rad/s,0.7000215986,0.6985892350
+Physics + residual,27,Position,m,0.0459280339,0.0440766794
+Physics + residual,27,Linear velocity,m/s,0.1727927710,0.1704579560
+Physics + residual,27,Orientation,rad,0.1366650827,0.1364186070
+Physics + residual,27,Angular velocity,rad/s,0.7003718795,0.6989149450
+Physics + residual,28,Position,m,0.0478224780,0.0459152826
+Physics + residual,28,Linear velocity,m/s,0.1838658199,0.1813182059
+Physics + residual,28,Orientation,rad,0.1425116647,0.1422499176
+Physics + residual,28,Angular velocity,rad/s,0.6996188376,0.6981361876
+Physics + residual,29,Position,m,0.0497524319,0.0477912861
+Physics + residual,29,Linear velocity,m/s,0.1955479699,0.1927762846
+Physics + residual,29,Orientation,rad,0.1482633222,0.1479861590
+Physics + residual,29,Angular velocity,rad/s,0.6978839191,0.6963697872
+Physics + residual,30,Position,m,0.0517223760,0.0497091020
+Physics + residual,30,Linear velocity,m/s,0.2078566562,0.2048502222
+Physics + residual,30,Orientation,rad,0.1539091127,0.1536165655
+Physics + residual,30,Angular velocity,rad/s,0.6952967656,0.6937477668
+Physics + residual,31,Position,m,0.0537388009,0.0516752028
+Physics + residual,31,Linear velocity,m/s,0.2208145293,0.2175634710
+Physics + residual,31,Orientation,rad,0.1594386332,0.1591308360
+Physics + residual,31,Angular velocity,rad/s,0.6919001610,0.6903171632
+Physics + residual,32,Position,m,0.0558100295,0.0536978610
+Physics + residual,32,Linear velocity,m/s,0.2343923126,0.2308874409
+Physics + residual,32,Orientation,rad,0.1648394145,0.1645165607
+Physics + residual,32,Angular velocity,rad/s,0.6877623955,0.6861436724
+Physics + residual,33,Position,m,0.0579460149,0.0557870818
+Physics + residual,33,Linear velocity,m/s,0.2485731851,0.2448052898
+Physics + residual,33,Orientation,rad,0.1700976260,0.1697599288
+Physics + residual,33,Angular velocity,rad/s,0.6829632247,0.6813020913
+Physics + residual,34,Position,m,0.0601559259,0.0579520920
+Physics + residual,34,Linear velocity,m/s,0.2633294880,0.2592887842
+Physics + residual,34,Orientation,rad,0.1752022668,0.1748499836
+Physics + residual,34,Angular velocity,rad/s,0.6775956665,0.6758847611
+Physics + residual,35,Position,m,0.0624470996,0.0602002593
+Physics + residual,35,Linear velocity,m/s,0.2786280296,0.2743041752
+Physics + residual,35,Orientation,rad,0.1801434224,0.1797768257
+Physics + residual,35,Angular velocity,rad/s,0.6717627920,0.6699996676
+Physics + residual,36,Position,m,0.0648255993,0.0625377191
+Physics + residual,36,Linear velocity,m/s,0.2944393210,0.2898224799
+Physics + residual,36,Orientation,rad,0.1849122400,0.1845315401
+Physics + residual,36,Angular velocity,rad/s,0.6655661902,0.6637515514
+Physics + residual,37,Position,m,0.0672988580,0.0649719001
+Physics + residual,37,Linear velocity,m/s,0.3107447243,0.3058268926
+Physics + residual,37,Orientation,rad,0.1895006693,0.1891058790
+Physics + residual,37,Angular velocity,rad/s,0.6591084396,0.6572371698
+Physics + residual,38,Position,m,0.0698735223,0.0675094551
+Physics + residual,38,Linear velocity,m/s,0.3275143733,0.3222890819
+Physics + residual,38,Orientation,rad,0.1939017418,0.1934927464
+Physics + residual,38,Angular velocity,rad/s,0.6524939784,0.6505525350
+Physics + residual,39,Position,m,0.0725597427,0.0701605800
+Physics + residual,39,Linear velocity,m/s,0.3447311320,0.3391910519
+Physics + residual,39,Orientation,rad,0.1981094217,0.1976862299
+Physics + residual,39,Angular velocity,rad/s,0.6458170773,0.6437897201
+Physics + residual,40,Position,m,0.0753675820,0.0729354344
+Physics + residual,40,Linear velocity,m/s,0.3623765236,0.3565116371
+Physics + residual,40,Orientation,rad,0.2021184911,0.2016813857
+Physics + residual,40,Angular velocity,rad/s,0.6391782423,0.6370546790
+Physics + residual,41,Position,m,0.0783079257,0.0758448553
+Physics + residual,41,Linear velocity,m/s,0.3804253085,0.3742240359
+Physics + residual,41,Orientation,rad,0.2059247787,0.2054742459
+Physics + residual,41,Angular velocity,rad/s,0.6326869320,0.6304581699
+Physics + residual,42,Position,m,0.0813887536,0.0788966341
+Physics + residual,42,Linear velocity,m/s,0.3988460025,0.3922983181
+Physics + residual,42,Orientation,rad,0.2095244782,0.2090610495
+Physics + residual,42,Angular velocity,rad/s,0.6264692649,0.6241190534
+Physics + residual,43,Position,m,0.0846170761,0.0820974042
+Physics + residual,43,Linear velocity,m/s,0.4176014502,0.4107016314
+Physics + residual,43,Orientation,rad,0.2129142246,0.2124383011
+Physics + residual,43,Angular velocity,rad/s,0.6206327351,0.6181319501
+Physics + residual,44,Position,m,0.0879997981,0.0854536636
+Physics + residual,44,Linear velocity,m/s,0.4366557936,0.4294029882
+Physics + residual,44,Orientation,rad,0.2160911337,0.2156028277
+Physics + residual,44,Angular velocity,rad/s,0.6152715906,0.6125835232
+Physics + residual,45,Position,m,0.0915433427,0.0889714913
+Physics + residual,45,Linear velocity,m/s,0.4559749736,0.4483712234
+Physics + residual,45,Orientation,rad,0.2190529410,0.2185521083
+Physics + residual,45,Angular velocity,rad/s,0.6104562242,0.6075445800
+Physics + residual,46,Position,m,0.0952537075,0.0926565646
+Physics + residual,46,Linear velocity,m/s,0.4755307262,0.4675789774
+Physics + residual,46,Orientation,rad,0.2217985903,0.2212848428
+Physics + residual,46,Angular velocity,rad/s,0.6062488320,0.6030820810
+Physics + residual,47,Position,m,0.0991362343,0.0965137430
+Physics + residual,47,Linear velocity,m/s,0.4952990538,0.4870025054
+Physics + residual,47,Orientation,rad,0.2243283967,0.2238010856
+Physics + residual,47,Angular velocity,rad/s,0.6027675258,0.5993183074
+Physics + residual,48,Position,m,0.1031944691,0.1005460028
+Physics + residual,48,Linear velocity,m/s,0.5152539481,0.5066168436
+Physics + residual,48,Orientation,rad,0.2266444721,0.2261024837
+Physics + residual,48,Angular velocity,rad/s,0.6001623118,0.5964037999
+Physics + residual,49,Position,m,0.1074322233,0.1047565303
+Physics + residual,49,Linear velocity,m/s,0.5353634779,0.5263924175
+Physics + residual,49,Orientation,rad,0.2287502594,0.2281920149
+Physics + residual,49,Angular velocity,rad/s,0.5985255701,0.5944259264
+Physics + residual,50,Position,m,0.1118533006,0.1091487459
+Physics + residual,50,Linear velocity,m/s,0.5555936522,0.5462971087
+Physics + residual,50,Orientation,rad,0.2306493585,0.2300728096
+Physics + residual,50,Angular velocity,rad/s,0.5979211671,0.5934489786
+LSTM,1,Position,m,0.0079385022,0.0079385020
+LSTM,1,Linear velocity,m/s,0.0246832738,0.0246832739
+LSTM,1,Orientation,rad,0.0065503992,0.0065503992
+LSTM,1,Angular velocity,rad/s,0.1020567320,0.1020567319
+LSTM,2,Position,m,0.0120307539,0.0119538756
+LSTM,2,Linear velocity,m/s,0.0372284794,0.0372241548
+LSTM,2,Orientation,rad,0.0100700122,0.0100690332
+LSTM,2,Angular velocity,rad/s,0.1662979040,0.1662110275
+LSTM,3,Position,m,0.0162139923,0.0160604117
+LSTM,3,Linear velocity,m/s,0.0477129426,0.0477044036
+LSTM,3,Orientation,rad,0.0130953261,0.0130936369
+LSTM,3,Angular velocity,rad/s,0.2172401798,0.2170266066
+LSTM,4,Position,m,0.0200405417,0.0198102802
+LSTM,4,Linear velocity,m/s,0.0583794548,0.0583621729
+LSTM,4,Orientation,rad,0.0160880187,0.0160854342
+LSTM,4,Angular velocity,rad/s,0.2570891377,0.2567526267
+LSTM,5,Position,m,0.0234743188,0.0231678424
+LSTM,5,Linear velocity,m/s,0.0688168037,0.0687844319
+LSTM,5,Orientation,rad,0.0191744701,0.0191701827
+LSTM,5,Angular velocity,rad/s,0.2892750785,0.2888478868
+LSTM,6,Position,m,0.0266215011,0.0262396381
+LSTM,6,Linear velocity,m/s,0.0787947183,0.0787392900
+LSTM,6,Orientation,rad,0.0223776672,0.0223702123
+LSTM,6,Angular velocity,rad/s,0.3178662731,0.3173792431
+LSTM,7,Position,m,0.0296249066,0.0291688936
+LSTM,7,Linear velocity,m/s,0.0884769153,0.0883907930
+LSTM,7,Orientation,rad,0.0257393994,0.0257272176
+LSTM,7,Angular velocity,rad/s,0.3462756081,0.3457407985
+LSTM,8,Position,m,0.0326292627,0.0321004087
+LSTM,8,Linear velocity,m/s,0.0980753161,0.0979513273
+LSTM,8,Orientation,rad,0.0293206883,0.0293024599
+LSTM,8,Angular velocity,rad/s,0.3752844716,0.3746993088
+LSTM,9,Position,m,0.0357382043,0.0351381116
+LSTM,9,Linear velocity,m/s,0.1077283313,0.1075598017
+LSTM,9,Orientation,rad,0.0331478174,0.0331225626
+LSTM,9,Angular velocity,rad/s,0.4033577816,0.4027203993
+LSTM,10,Position,m,0.0390236000,0.0383538543
+LSTM,10,Linear velocity,m/s,0.1175170663,0.1172972294
+LSTM,10,Orientation,rad,0.0371671932,0.0371340557
+LSTM,10,Angular velocity,rad/s,0.4291931196,0.4285088295
+LSTM,11,Position,m,0.0425364570,0.0417989032
+LSTM,11,Linear velocity,m/s,0.1274904756,0.1272123470
+LSTM,11,Orientation,rad,0.0413031415,0.0412612892
+LSTM,11,Angular velocity,rad/s,0.4529592684,0.4522367269
+LSTM,12,Position,m,0.0462889759,0.0454855578
+LSTM,12,Linear velocity,m/s,0.1377189238,0.1373738527
+LSTM,12,Orientation,rad,0.0455434544,0.0454930042
+LSTM,12,Angular velocity,rad/s,0.4752514913,0.4744920607
+LSTM,13,Position,m,0.0502632413,0.0493959926
+LSTM,13,Linear velocity,m/s,0.1482540513,0.1478323902
+LSTM,13,Orientation,rad,0.0498945418,0.0498360399
+LSTM,13,Angular velocity,rad/s,0.4967332228,0.4959364898
+LSTM,14,Position,m,0.0544411367,0.0535122863
+LSTM,14,Linear velocity,m/s,0.1591214901,0.1586134488
+LSTM,14,Orientation,rad,0.0543271983,0.0542608666
+LSTM,14,Angular velocity,rad/s,0.5177842655,0.5169530853
+LSTM,15,Position,m,0.0588052680,0.0578172010
+LSTM,15,Linear velocity,m/s,0.1703176688,0.1697135766
+LSTM,15,Orientation,rad,0.0588330727,0.0587588812
+LSTM,15,Angular velocity,rad/s,0.5382258213,0.5373638242
+LSTM,16,Position,m,0.0633392385,0.0622942780
+LSTM,16,Linear velocity,m/s,0.1818357135,0.1811257188
+LSTM,16,Orientation,rad,0.0634225458,0.0633404994
+LSTM,16,Angular velocity,rad/s,0.5578016869,0.5569105581
+LSTM,17,Position,m,0.0680253663,0.0669258492
+LSTM,17,Linear velocity,m/s,0.1936717990,0.1928458798
+LSTM,17,Orientation,rad,0.0680692949,0.0679795240
+LSTM,17,Angular velocity,rad/s,0.5765802397,0.5756582943
+LSTM,18,Position,m,0.0728460449,0.0716944544
+LSTM,18,Linear velocity,m/s,0.2058188773,0.2048676960
+LSTM,18,Orientation,rad,0.0727560796,0.0726585590
+LSTM,18,Angular velocity,rad/s,0.5948263603,0.5938724761
+LSTM,19,Position,m,0.0777824793,0.0765814197
+LSTM,19,Linear velocity,m/s,0.2182806791,0.2171956787
+LSTM,19,Orientation,rad,0.0775036587,0.0773983990
+LSTM,19,Angular velocity,rad/s,0.6127121033,0.6117260843
+LSTM,20,Position,m,0.0828199911,0.0815719483
+LSTM,20,Linear velocity,m/s,0.2310600905,0.2298328198
+LSTM,20,Orientation,rad,0.0823161569,0.0822031305
+LSTM,20,Angular velocity,rad/s,0.6302973587,0.6292759740
+LSTM,21,Position,m,0.0879498271,0.0866573614
+LSTM,21,Linear velocity,m/s,0.2441553331,0.2427765275
+LSTM,21,Orientation,rad,0.0871661114,0.0870454372
+LSTM,21,Angular velocity,rad/s,0.6476539746,0.6465930505
+LSTM,22,Position,m,0.0931653463,0.0918310876
+LSTM,22,Linear velocity,m/s,0.2575607729,0.2560204474
+LSTM,22,Orientation,rad,0.0920584157,0.0919301332
+LSTM,22,Angular velocity,rad/s,0.6648304907,0.6637284348
+LSTM,23,Position,m,0.0984596371,0.0970862019
+LSTM,23,Linear velocity,m/s,0.2712662763,0.2695542165
+LSTM,23,Orientation,rad,0.0970070088,0.0968711458
+LSTM,23,Angular velocity,rad/s,0.6818317793,0.6806855509
+LSTM,24,Position,m,0.1038262836,0.1024163500
+LSTM,24,Linear velocity,m/s,0.2852477070,0.2833544587
+LSTM,24,Orientation,rad,0.1019969041,0.1018535293
+LSTM,24,Angular velocity,rad/s,0.6987364764,0.6975392748
+LSTM,25,Position,m,0.1092635038,0.1078199422
+LSTM,25,Linear velocity,m/s,0.2994746299,0.2973914482
+LSTM,25,Orientation,rad,0.1070257683,0.1068748851
+LSTM,25,Angular velocity,rad/s,0.7155776886,0.7143282714
+LSTM,26,Position,m,0.1147643638,0.1132900645
+LSTM,26,Linear velocity,m/s,0.3139313895,0.3116494904
+LSTM,26,Orientation,rad,0.1121025693,0.1119441833
+LSTM,26,Angular velocity,rad/s,0.7324810818,0.7311817586
+LSTM,27,Position,m,0.1203209463,0.1188187145
+LSTM,27,Linear velocity,m/s,0.3286080766,0.3261181397
+LSTM,27,Orientation,rad,0.1172126937,0.1170467847
+LSTM,27,Angular velocity,rad/s,0.7494432018,0.7480946903
+LSTM,28,Position,m,0.1259278363,0.1244007340
+LSTM,28,Linear velocity,m/s,0.3435109936,0.3408029938
+LSTM,28,Orientation,rad,0.1223389227,0.1221654692
+LSTM,28,Angular velocity,rad/s,0.7664811366,0.7650783381
+LSTM,29,Position,m,0.1315804374,0.1300315751
+LSTM,29,Linear velocity,m/s,0.3586508365,0.3557151849
+LSTM,29,Orientation,rad,0.1274896981,0.1273085623
+LSTM,29,Angular velocity,rad/s,0.7836516315,0.7821864252
+LSTM,30,Position,m,0.1372738170,0.1357057804
+LSTM,30,Linear velocity,m/s,0.3740561564,0.3708834138
+LSTM,30,Orientation,rad,0.1326641670,0.1324753821
+LSTM,30,Angular velocity,rad/s,0.8009933910,0.7994627098
+LSTM,31,Position,m,0.1430039787,0.1414193103
+LSTM,31,Linear velocity,m/s,0.3897505089,0.3863320478
+LSTM,31,Orientation,rad,0.1378503490,0.1376539815
+LSTM,31,Angular velocity,rad/s,0.8184890823,0.8168928727
+LSTM,32,Position,m,0.1487684447,0.1471695467
+LSTM,32,Linear velocity,m/s,0.4057412982,0.4020700146
+LSTM,32,Orientation,rad,0.1430561444,0.1428523039
+LSTM,32,Angular velocity,rad/s,0.8362104414,0.8345436685
+LSTM,33,Position,m,0.1545644752,0.1529538124
+LSTM,33,Linear velocity,m/s,0.4219986711,0.4180684852
+LSTM,33,Orientation,rad,0.1482822100,0.1480709877
+LSTM,33,Angular velocity,rad/s,0.8542753754,0.8525239547
+LSTM,34,Position,m,0.1603916476,0.1587715076
+LSTM,34,Linear velocity,m/s,0.4384976703,0.4343018186
+LSTM,34,Orientation,rad,0.1535088253,0.1532904937
+LSTM,34,Angular velocity,rad/s,0.8726858139,0.8708337891
+LSTM,35,Position,m,0.1662507754,0.1646235484
+LSTM,35,Linear velocity,m/s,0.4552415188,0.4507731366
+LSTM,35,Orientation,rad,0.1587302048,0.1585048946
+LSTM,35,Angular velocity,rad/s,0.8913060442,0.8893450445
+LSTM,36,Position,m,0.1721404128,0.1705081035
+LSTM,36,Linear velocity,m/s,0.4722480878,0.4675003616
+LSTM,36,Orientation,rad,0.1639496206,0.1637174407
+LSTM,36,Angular velocity,rad/s,0.9101900050,0.9081155021
+LSTM,37,Position,m,0.1780579074,0.1764223635
+LSTM,37,Linear velocity,m/s,0.4895303173,0.4844979338
+LSTM,37,Orientation,rad,0.1691563363,0.1689174532
+LSTM,37,Angular velocity,rad/s,0.9294973990,0.9272961533
+LSTM,38,Position,m,0.1840026533,0.1823654709
+LSTM,38,Linear velocity,m/s,0.5070940451,0.5017730325
+LSTM,38,Orientation,rad,0.1743400731,0.1740946270
+LSTM,38,Angular velocity,rad/s,0.9492763732,0.9469192752
+LSTM,39,Position,m,0.1899743629,0.1883370041
+LSTM,39,Linear velocity,m/s,0.5249442545,0.5193292033
+LSTM,39,Orientation,rad,0.1794994038,0.1792475976
+LSTM,39,Angular velocity,rad/s,0.9696208249,0.9670725167
+LSTM,40,Position,m,0.1959713287,0.1943353133
+LSTM,40,Linear velocity,m/s,0.5430907518,0.5371745448
+LSTM,40,Orientation,rad,0.1846253086,0.1843673300
+LSTM,40,Angular velocity,rad/s,0.9906075960,0.9878379932
+LSTM,41,Position,m,0.2019940886,0.2003606677
+LSTM,41,Linear velocity,m/s,0.5615538734,0.5553279115
+LSTM,41,Orientation,rad,0.1897040774,0.1894401256
+LSTM,41,Angular velocity,rad/s,1.0121618116,1.0091539850
+LSTM,42,Position,m,0.2080431312,0.2064133093
+LSTM,42,Linear velocity,m/s,0.5803376225,0.5737945190
+LSTM,42,Orientation,rad,0.1947372982,0.1944673045
+LSTM,42,Angular velocity,rad/s,1.0342941815,1.0310397314
+LSTM,43,Position,m,0.2141169223,0.2124914159
+LSTM,43,Linear velocity,m/s,0.5994278592,0.5925644891
+LSTM,43,Orientation,rad,0.1997257854,0.1994492782
+LSTM,43,Angular velocity,rad/s,1.0571716444,1.0536565992
+LSTM,44,Position,m,0.2202147949,0.2185936682
+LSTM,44,Linear velocity,m/s,0.6188108891,0.6116285838
+LSTM,44,Orientation,rad,0.2046506485,0.2043664801
+LSTM,44,Angular velocity,rad/s,1.0809032624,1.0771034113
+LSTM,45,Position,m,0.2263362757,0.2247192738
+LSTM,45,Linear velocity,m/s,0.6384731012,0.6309761666
+LSTM,45,Orientation,rad,0.2095007128,0.2092071854
+LSTM,45,Angular velocity,rad/s,1.1054907569,1.1013829728
+LSTM,46,Position,m,0.2324787674,0.2308653102
+LSTM,46,Linear velocity,m/s,0.6584035488,0.6505970419
+LSTM,46,Orientation,rad,0.2142762725,0.2139708413
+LSTM,46,Angular velocity,rad/s,1.1308807835,1.1264561619
+LSTM,47,Position,m,0.2386409878,0.2370301732
+LSTM,47,Linear velocity,m/s,0.6785931244,0.6704814253
+LSTM,47,Orientation,rad,0.2189685182,0.2186485571
+LSTM,47,Angular velocity,rad/s,1.1570259669,1.1522812451
+LSTM,48,Position,m,0.2448222869,0.2432132341
+LSTM,48,Linear velocity,m/s,0.6990395565,0.6906267969
+LSTM,48,Orientation,rad,0.2235700924,0.2232325297
+LSTM,48,Angular velocity,rad/s,1.1839487625,1.1788691430
+LSTM,49,Position,m,0.2510222954,0.2494138208
+LSTM,49,Linear velocity,m/s,0.7197435622,0.7110363421
+LSTM,49,Orientation,rad,0.2280803267,0.2277217852
+LSTM,49,Angular velocity,rad/s,1.2118053839,1.2063663378
+LSTM,50,Position,m,0.2572399348,0.2556310846
+LSTM,50,Linear velocity,m/s,0.7407030872,0.7317090182
+LSTM,50,Orientation,rad,0.2324936948,0.2321101758
+LSTM,50,Angular velocity,rad/s,1.2406870392,1.2348614680
